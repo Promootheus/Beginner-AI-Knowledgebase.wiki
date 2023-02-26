@@ -1,16 +1,16 @@
 ***
-What PC Hardware are you installing this on?
+**What PC Hardware are you installing this on?**
 ***
-CPU: AMD Ryzen Threadripper 1920X 12-Core Processor
-RAM: 64GB DDR4 - Quad Channel
-Storage: 1TB NVME
-GPU: Gigabyte 2080TI (11GB VRAM)
+CPU: AMD Ryzen Threadripper 1920X 12-Core Processor<br />
+RAM: 64GB DDR4 - Quad Channel<br />
+Storage: 1TB NVME<br />
+GPU: Gigabyte 2080TI (11GB VRAM)<br />
 ***
-Is your hardware good enough to run this well?
+**Is your hardware good enough to run this well?**
 ***
 No, I would need a GPU with about 24GB of VRAM to be able to utilize the GPU, so I'm going to have to use CPU instead. :-(
 ***
-What installation steps did you perform?
+**What installation steps did you perform?**
 ***
 1. Download and install Python 3.10 from https://www.python.org/downloads/windows/
 2. Download PIP installer - https://bootstrap.pypa.io/get-pip.py  
@@ -19,17 +19,17 @@ What installation steps did you perform?
 
 In my case, I’m choosing the following.
 
-PyTorch Build: Windows
-Your OS: Windows
-Package: Pip
-Language: Python
-Compute Platform: CPU
+PyTorch Build: Windows<br />
+Your OS: Windows<br />
+Package: Pip<br />
+Language: Python<br />
+Compute Platform: CPU<br />
 
-Run this Command: pip3 install torch torchvision torchaudio
+Run this Command: `pip3 install torch torchvision torchaudio`
 
 Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU version because 11GB isn’t enough space to hold the 16bit or 32bit float version of the model in VRAM, although I do have 64GB System RAM and a Threadripper 1920x so I may be able to scrape by, though I expect it to be much slower than if I were using GPU (someone has guesstimated that it will be about 5% as fast).
 
-5.Install Transformers with pip install transformers
+5.Install Transformers with `pip install transformers`
 
 6.Enter python from the command line
 
