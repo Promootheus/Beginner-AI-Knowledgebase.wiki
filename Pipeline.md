@@ -1,6 +1,6 @@
 In GPT-J, a pipeline refers to a sequence of processing steps that are applied to input data in order to generate output. The input to a pipeline can be raw text, and the output can be generated text, classification labels, or other types of data.
 
-A pipeline in GPT-J typically involves several processing steps, which may include tokenization, encoding, inference using the GPT-J model, and decoding to generate the output. These processing steps can be combined into a single pipeline for ease of use.
+A pipeline in GPT-J typically involves several processing steps, which may include [tokenization](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Tokenization), encoding, inference using the GPT-J model, and decoding to generate the output. These processing steps can be combined into a single pipeline for ease of use.
 
 For example, a text generation pipeline in GPT-J might involve the following steps:
 
