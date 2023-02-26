@@ -66,7 +66,7 @@ tf_model.h5 file is the pre-trained model file for the GPT-J language model. It 
 
 a file that contains the configuration and vocabulary of the tokenizer used to preprocess the text data for GPT-J model training and text generation. The tokenizer is responsible for breaking down raw text input into a sequence of tokens that can be processed by the model. The tokenizer.json file contains metadata and parameters such as the special tokens used for padding, masking, and separation, the maximum sequence length allowed for input, and the vocabulary size and mapping between tokens and their numerical IDs. The tokenizer.json file can be loaded into the Hugging Face Transformers library or other NLP frameworks to preprocess text input for GPT-J text generation. 
 
-**tokenizer_config.json **
+**tokenizer_config.json**
 
 a configuration file that contains additional parameters and settings for the tokenizer used in GPT-J model training and text generation. It is related to the tokenizer.json file, which contains the vocabulary and basic configuration information. The tokenizer_config.json file contains additional metadata and settings for the tokenizer, such as the tokenization mode, which determines how the input text is split into tokens, and the handling of special characters, emojis, or non-ASCII characters in the text. The tokenizer_config.json file can be loaded along with the tokenizer.json file to configure the tokenizer for specific text preprocessing needs in GPT-J model training and text generation. It is used by the Hugging Face Transformers library or other NLP frameworks to preprocess text input for GPT-J. 
 
