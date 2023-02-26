@@ -19,7 +19,7 @@ The advantage of using BPE for tokenization is that it can handle rare and out-o
 ***
 Byte Pair Encoding Example
 ***
-Suppose we have a training corpus that includes the following words: "hello", "world", "hell", "ocean", "helicopter". To create a BPE vocabulary, we can perform the following steps:
+Suppose we have a [training corpus](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Training-Corpus) that includes the following words: "hello", "world", "hell", "ocean", "helicopter". To create a BPE vocabulary, we can perform the following steps:
 
 Initialize the vocabulary with a set of atomic symbols, such as the individual characters in the corpus: {h, e, l, o, w, r, d, c, n, p, t}
 
