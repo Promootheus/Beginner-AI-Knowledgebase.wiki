@@ -35,3 +35,5 @@ Is there a pre-processed version I could download?
 ***
 
 Hugging Face team has already pre-processed the Pile dataset and provided pre-processed versions of the data that are compatible with their Transformers library. These pre-processed versions include tokenized versions of the data, as well as additional metadata and annotations that can be used to train and evaluate language models or other natural language processing models.
+
+Go to [https://huggingface.co/datasets/the_pile/tree/main](https://huggingface.co/datasets/the_pile/tree/main) and download the_pile.py and run this to download it.
