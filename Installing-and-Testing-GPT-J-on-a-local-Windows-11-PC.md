@@ -13,7 +13,7 @@ Compute Platform: CPU
 
 Run this Command: pip3 install torch torchvision torchaudio
 
-Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU version because 11GB isn’t enough space to hold the 16bit or 32bit float version of the model in VRAM, although I do have 64GB System RAM and a Threadripper 1920x so I may be able to scrape by, though I expect it to be much slower than if I were using GPU.
+Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU version because 11GB isn’t enough space to hold the 16bit or 32bit float version of the model in VRAM, although I do have 64GB System RAM and a Threadripper 1920x so I may be able to scrape by, though I expect it to be much slower than if I were using GPU (someone has guesstimated that it will be about 5% as fast).
 
 5.Install Transformers with pip install transformers
 
