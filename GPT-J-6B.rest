@@ -5,6 +5,7 @@
 **What are the files in the repository?**
 
 **added_tokens.json**
+<p style="color:blue">This text will be blue</p>
 
 Extra list of words and their associated index integer
 
