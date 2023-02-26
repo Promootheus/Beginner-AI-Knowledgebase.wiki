@@ -64,6 +64,27 @@ Enter the following line by line<br />
 `prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”`<br /><br />
 `res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)`
 
+***
+How was performance?
+***
+Using the gpt-j-6b-main...<br />
+RAM Usage: 23.363GB<br />
+CPU Usage: 54%<br />
+Time to generate response: 2m30s<br />
+***
+Output of res?
+***
+`>>> res`<br />
+`[{'generated_text': 'How did Bucky Barnes and Natasha Romanoff meet in the comics?\n\nNatasha Romanoff is a Russian spy who was trained by the KGB. She is a highly skilled assassin and a master of martial arts. She is also a highly skilled spy. She is a member of the Avengers and the X-Men. She is also a member of the Avengers and the X-Men. She is also a member of the Avengers and the X-Men. She is also a member of the'}]`
+***
+Any issues?
+***
+No, but I did get a warning. Looks like I was using an out of date method that will soon be removed.<br />
+
+`py:1186: UserWarning: You have modified the pretrained model configuration to control generation. This is a deprecated strategy to control generation and will be removed soon, in a future version. Please use a generation configuration file (see https://huggingface.co/docs/transformers/main_classes/text_generation)`
+
+
+
 
 
 
