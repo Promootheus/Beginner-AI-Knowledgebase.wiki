@@ -1,5 +1,5 @@
 ***
-1. Tokenization 
+1. [Tokenization](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Tokenization) 
 ***
 The input question is first broken down into individual words and punctuation marks, a process called tokenization. This creates a list of tokens that the model can understand.
 ***
