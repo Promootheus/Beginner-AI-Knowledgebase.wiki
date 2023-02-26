@@ -4,6 +4,8 @@
 
 [Embedding Layer](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Embedding-Layer)
 
+[Encoding](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Encoding)
+
 [FeedForward Layer](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/FeedForward-Layer)
 
 [Graph Structure](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Graph-Structure)
