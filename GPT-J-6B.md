@@ -23,7 +23,7 @@ The flax_model.msgpack file contains the learned parameters of the GPT-J model, 
 When using the Hugging Face transformers library to interact with GPT-J, you do not need to work with the flax_model.msgpack file directly. Instead, you can use the pre-trained GPT-J models that are available through the Hugging Face Model Hub, which provide pre-converted PyTorch checkpoint files that can be loaded into the transformers library.
 
 
-**merges.txt **
+**merges.txt**
 
 In the GPT-J repository, merges.txt is a text file that contains the merge rules used to build the byte-level BPE (Byte Pair Encoding) vocabulary for the GPT-J model. BPE is a popular method for subword tokenization, where words are broken down into smaller subword units that can be represented more efficiently and flexibly by the model.
 
@@ -37,7 +37,7 @@ This rule specifies that the subword units "i" and "n" should be merged into a n
 The merges.txt file is important because it defines the vocabulary that the GPT-J model uses to represent text inputs. By adjusting the merge rules in the merges.txt file, you can customize the vocabulary of the model to better suit your specific use case or domain. However, modifying the merge rules requires retraining the model's tokenizer and can be a complex and time-consuming process. 
 
 
-**pytorch_model.bin **
+**pytorch_model.bin**
 
 A binary file that contains the pre-trained parameters of the GPT-J model in the PyTorch format. The PyTorch format is a common format for storing and loading deep learning models in the PyTorch library.
 
@@ -47,7 +47,7 @@ The pytorch_model.bin file contains the learned parameters of the GPT-J model, w
 
 When using the Hugging Face transformers library to interact with GPT-J, you can load the pre-trained GPT-J model from the pytorch_model.bin file using the from_pretrained() method provided by the library. This method automatically handles the process of downloading and loading the model weights from the Hugging Face Model Hub, and returns a PyTorch model object that can be used for a wide range of natural language processing tasks. 
 
-**special_tokens_map.json **
+**special_tokens_map.json**
 
 In the GPT-J repository, special_tokens_map.json is a JSON file that maps special tokens used by the GPT-J model to their corresponding token IDs. Special tokens are tokens that have a special meaning or function in the model, such as the beginning-of-sequence token, end-of-sequence token, or padding token.
 
@@ -62,7 +62,7 @@ tf_model.h5
 tf_model.h5 file is the pre-trained model file for the GPT-J language model. It contains the weights and architecture of the neural network model trained on a massive amount of text data, allowing it to generate high-quality, coherent and human-like text output. The file is stored in the HDF5 format and can be loaded into the TensorFlow or PyTorch framework to generate text or perform other natural language processing tasks. The tf_model.h5 file in the GPT-J repository is one of the largest and most powerful language models available for generating text, with over 6 billion parameters. 
 
 
-**tokenizer.json **
+**tokenizer.json**
 
 a file that contains the configuration and vocabulary of the tokenizer used to preprocess the text data for GPT-J model training and text generation. The tokenizer is responsible for breaking down raw text input into a sequence of tokens that can be processed by the model. The tokenizer.json file contains metadata and parameters such as the special tokens used for padding, masking, and separation, the maximum sequence length allowed for input, and the vocabulary size and mapping between tokens and their numerical IDs. The tokenizer.json file can be loaded into the Hugging Face Transformers library or other NLP frameworks to preprocess text input for GPT-J text generation. 
 
