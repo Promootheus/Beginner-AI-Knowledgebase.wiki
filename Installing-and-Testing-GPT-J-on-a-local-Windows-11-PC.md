@@ -1,3 +1,17 @@
+***
+What PC Hardware are you installing this on?
+***
+CPU: AMD Ryzen Threadripper 1920X 12-Core Processor
+RAM: 64GB DDR4 - Quad Channel
+Storage: 1TB NVME
+GPU: Gigabyte 2080TI (11GB VRAM)
+***
+Is your hardware good enough to run this well?
+***
+No, I would need a GPU with about 24GB of VRAM to be able to utilize the GPU, so I'm going to have to use CPU instead. :-(
+***
+What installation steps did you perform?
+***
 1. Download and install Python 3.10 from https://www.python.org/downloads/windows/
 2. Download PIP installer - https://bootstrap.pypa.io/get-pip.py  
 3. From a CMD run python get-pip.py  
@@ -21,19 +35,19 @@ Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU ver
 
 7.Within Python enter
 
-from transformers import pipeline
+`from transformers import pipeline`
 
 8.setup the generator…
-generator = pipeline(‘text-generation’, model=‘EleutherAI/gpt-j-6b-Float16’)
+`generator = pipeline(‘text-generation’, model=‘EleutherAI/gpt-j-6b-Float16’)`
 (This will download the pretrained model)
 
 9. create a new variable called prompt
-prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”
+`prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”`
 
-res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)
+`res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)`
 
 10. Save the cached copy to another drive dedicated to storing the models.
-generator.save_pretrained(“D:\AI\pipelines\gpt-neox-20b”)
+`generator.save_pretrained(“D:\AI\pipelines\gpt-neox-20b”)`
 
-11. In future when loading the model use…
-generator = pipeline(‘text-generation’, model = “D:\AI\pipelines\gpt-j-6b-Float16”)
+11. In future when loading the model I use…
+`generator = pipeline(‘text-generation’, model = “D:\AI\pipelines\gpt-j-6b-Float16”)`
