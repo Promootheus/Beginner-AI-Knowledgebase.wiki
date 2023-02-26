@@ -52,3 +52,19 @@ What programming language is the library written in?
 ***
 
 The library is written in Rust, a high-performance systems programming language, and provides bindings for several programming languages, including Python and JavaScript.
+
+***
+
+How do I install the Hugging Face Tokenizers library?
+
+***
+
+Install the Tokenizers library by running the following command:
+
+`pip install tokenizers`
+
+This will download and install the latest version of the Tokenizers library from the Python Package Index.
+
+Once the installation is complete, you can import the Tokenizers library in your Python code using the following statement:
+
+`from tokenizers import Tokenizer`
