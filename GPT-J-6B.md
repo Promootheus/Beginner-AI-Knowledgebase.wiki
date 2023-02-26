@@ -4,8 +4,10 @@
 
 **What are the files in the repository?**
 
-**added_tokens.json**
-<p style="color:blue">This text will be blue</p>
+--- | ---
+File | What does it do?
+**added_tokens.json** |
+
 
 Extra list of words and their associated index integer
 
