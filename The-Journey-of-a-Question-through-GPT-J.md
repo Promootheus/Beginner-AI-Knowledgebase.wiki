@@ -11,7 +11,7 @@ Each token is then encoded into a corresponding vector representation, which cap
 ***
 Multi-layer Processing: GPT-J processes the encoded question through multiple layers of neural networks, with each layer building upon the previous layer's understanding of the text. The model applies mathematical operations to the token vectors to learn patterns and relationships between them.
 ***
-4. Attention Mechanism
+4. [Attention Mechanism](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Attention-Mechanism)
 ***
 GPT-J also uses an attention mechanism to focus on the most relevant parts of the input question. This mechanism allows the model to identify which parts of the input text are most important for generating a response.
 ***
