@@ -49,7 +49,7 @@ Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU ver
 
 `res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)`
 
-10. Type in res to see the value
+10. Type in `res` to see the value
 
 11. Save the cached copy to another drive dedicated to storing the models.<br />
 
