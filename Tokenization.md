@@ -41,7 +41,7 @@ What actually does the tokenization?
 
 ***
 
-The tokenization is performed by the Hugging Face Tokenizers library.
+The tokenization is performed by the [Hugging Face Tokenizers Library](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Hugging-Face-Tokenizers-Library).
 
 The Tokenizers library provides a fast and efficient implementation of this algorithm, which can handle large-scale tokenization tasks on modern hardware. 
 
