@@ -3,7 +3,7 @@
 ***
 The input question is first broken down into individual words and punctuation marks, a process called tokenization. This creates a list of tokens that the model can understand.
 ***
-2. Encoding
+2. [Encoding](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Encoding)
 ***
 Each token is then encoded into a corresponding vector representation, which captures its context and meaning within the sentence. GPT-J uses a transformer-based architecture to perform this encoding.
 ***
