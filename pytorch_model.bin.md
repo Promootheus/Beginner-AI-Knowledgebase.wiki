@@ -4,12 +4,12 @@ The state_dict is a nested dictionary structure where the keys are the names of 
 
 For example, suppose we have a simple PyTorch model with two layers, named fc1 and fc2, each with a weight tensor and a bias tensor. The state_dict dictionary for this model might look like this:
 
-`{`<br />
-    `'fc1.weight': tensor([...]),`<br />
-    `'fc1.bias': tensor([...]),`<br />
-    `'fc2.weight': tensor([...]),`<br />
-    `'fc2.bias': tensor([...])`<br />
-`}`<br />
+{<br />
+         'fc1.weight': tensor([...]),<br />
+         'fc1.bias': tensor([...]),<br />
+         'fc2.weight': tensor([...]),<br />
+         'fc2.bias': tensor([...])<br />
+}<br />
 
 
 In this example, the top-level keys are the names of the layers, and the nested dictionaries contain the parameter names and tensor values for each layer.
