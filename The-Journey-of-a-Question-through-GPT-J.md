@@ -7,7 +7,7 @@ The input question is first broken down into individual words and punctuation ma
 ***
 Each token is then encoded into a corresponding vector representation, which captures its context and meaning within the sentence. GPT-J uses a transformer-based architecture to perform this encoding.
 ***
-3.Multi-layer Processing
+3.[Multi-Layer Processing](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Multi-layer-Processing)
 ***
 Multi-layer Processing: GPT-J processes the encoded question through multiple layers of neural networks, with each layer building upon the previous layer's understanding of the text. The model applies mathematical operations to the token vectors to learn patterns and relationships between them.
 ***
