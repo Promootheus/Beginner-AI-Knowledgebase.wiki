@@ -12,6 +12,8 @@
 
 [Layers](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Layers)
 
+[Neuron](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Neuron)
+
 [NLP](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/NLP)
 
 [Pipeline](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Pipeline)
