@@ -7,7 +7,7 @@
 |File | What does it do?|
 |:---:|:---:|
 added_tokens.json | Extra list of words and their associated index integer|
-config.json**|configuration settings for the model, e.g number of layers, size of the hidden state, size of the vocabulary, and other hyperparameters that affect the behavior of the model. configuration settings for the model, e.g number of layers, size of the hidden state, size of the vocabulary, and other hyperparameters that affect the behavior of the model.
+config.json**|configuration settings for the model, e.g number of layers, size of the hidden state, size of the vocabulary, and other hyperparameters that affect the behavior of the model. configuration settings for the model, e.g number of layers, size of the hidden state, size of the vocabulary, and other hyperparameters that affect the behavior of the model.|
 
 flax_model.msgpack|
 
