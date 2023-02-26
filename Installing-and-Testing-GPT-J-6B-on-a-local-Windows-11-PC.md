@@ -56,12 +56,12 @@ Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU ver
 `generator.save_pretrained(“D:\AI\pipelines\gpt-neox-20b”)`
 
 12. The next time I want to access the model I can do the following <br />
-Open a command prompt
-Type in python to to enter python.
-Enter the following line by line
-`from transformers import pipeline`
-`generator = pipeline(‘text-generation’, model = “D:\AI\pipelines\gpt-j-6b-Float16”)`
-`prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”`<br />
+Open a command prompt<br />
+Type in `python` to to enter python.<br />
+Enter the following line by line<br />
+`from transformers import pipeline`<br />
+`generator = pipeline(‘text-generation’, model = “D:\AI\pipelines\gpt-j-6b-Float16”)`<br />
+`prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”`<br /><br />
 `res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)`
 
 
