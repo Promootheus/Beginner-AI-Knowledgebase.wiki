@@ -30,3 +30,14 @@ Each layer consists of one feedforward block and one self attention block.
 Although the embedding matrix has a size of 50400, only 50257 entries are used by the GPT-2 tokenizer.
 
 The model consists of 28 layers with a model dimension of 4096, and a feedforward dimension of 16384. The model dimension is split into 16 heads, each with a dimension of 256. Rotary Position Embedding (RoPE) is applied to 64 dimensions of each head. The model is trained with a tokenization vocabulary of 50257, using the same set of BPEs as GPT-2/GPT-3.
+
+***
+What is it mean by 'model dimension' of 4096?
+***
+"model dimension" typically refers to the size of the hidden state vector used by the model's transformer layers.
+
+The hidden state vector used by the transformer layers has a fixed dimensionality, which is typically denoted by n. For example, in GPT-J-6B, the model dimension is 4096, meaning that the hidden state vector has 4096 dimensions. 
+
+The model dimension determines the number of parameters in the model and also affects the expressive power of the model. A larger model dimension allows the model to capture more complex patterns in the input data, but it also requires more computation and memory to train and use the model.
+
+Here hidden state vector has a dimension of 4096. This means that the vector has 4096 elements, each of which represents a different aspect of the input sequence. The vector is updated as the model processes each token in the input sequence, with each update capturing the model's evolving understanding of the sequence.
