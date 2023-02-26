@@ -1,0 +1,39 @@
+1. Download and install Python 3.10 from https://www.python.org/downloads/windows/
+2. Download PIP installer - https://bootstrap.pypa.io/get-pip.py  
+3. From a CMD run python get-pip.py  
+4. Go to https://pytorch.org/get-started/locally/ and select the appropriate setup you want in order to install the correct PyTorch elements.
+
+In my case, I’m choosing the following.
+
+PyTorch Build: Windows
+Your OS: Windows
+Package: Pip
+Language: Python
+Compute Platform: CPU
+
+Run this Command: pip3 install torch torchvision torchaudio
+
+Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU version because 11GB isn’t enough space to hold the 16bit or 32bit float version of the model in VRAM, although I do have 64GB System RAM and a Threadripper 1920x so I may be able to scrape by, though I expect it to be much slower than if I were using GPU.
+
+5.Install Transformers with pip install transformers
+
+6.Enter python from the command line
+
+7.in python –
+
+from transformers import pipeline
+
+8.setup the generator…
+generator = pipeline(‘text-generation’, model=‘EleutherAI/gpt-j-6b-Float16’)
+(This will download the pretrained model)
+
+9. create a new variable called prompt
+prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”
+
+res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)
+
+10. Save the cached copy to another drive dedicated to storing the models.
+generator.save_pretrained(“D:\AI\pipelines\gpt-neox-20b”)
+
+11. In future when loading the model use…
+generator = pipeline(‘text-generation’, model = “D:\AI\pipelines\gpt-j-6b-Float16”)
