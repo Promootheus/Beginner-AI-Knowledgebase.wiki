@@ -19,7 +19,7 @@ Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU ver
 
 6.Enter python from the command line
 
-7.in python –
+7.Within Python enter
 
 from transformers import pipeline
 
