@@ -1,4 +1,8 @@
-The Hugging Face Tokenizers library contains several files, each of which is used for a different purpose. Here is a brief overview of some of the key files in the library:
+The Hugging Face Tokenizers library contains several files, each of which is used for a different purpose. 
+
+[https://github.com/huggingface/tokenizers](https://github.com/huggingface/tokenizers)
+
+Here is a brief overview of some of the key files in the library:
 
 |File|Description|
 |--|--|
