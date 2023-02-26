@@ -4,7 +4,7 @@
 
 **What are the files in the repository?**
 
-**added_tokens.json **
+**added_tokens.json**
 
 Extra list of words and their associated index integer
 
