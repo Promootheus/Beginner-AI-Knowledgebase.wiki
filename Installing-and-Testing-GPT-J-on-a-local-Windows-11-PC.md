@@ -29,7 +29,8 @@ Run this Command: `pip3 install torch torchvision torchaudio`
 
 Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU version because 11GB isn’t enough space to hold the 16bit or 32bit float version of the model in VRAM, although I do have 64GB System RAM and a Threadripper 1920x so I may be able to scrape by, though I expect it to be much slower than if I were using GPU (someone has guesstimated that it will be about 5% as fast).
 
-5. Install Transformers with `pip install transformers`
+5. Install Transformers with <br />
+`pip install transformers`
 
 6. Enter python from the command line
 
@@ -38,16 +39,31 @@ Due to the VRAM limitation of my 2080Ti being 11GB, I’m opting for the CPU ver
 `from transformers import pipeline`
 
 8. Setup the generator<br />
+
 `generator = pipeline(‘text-generation’, model=‘EleutherAI/gpt-j-6b-Float16’)`<br />
 (This will download the pretrained model)
 
-9. Create a new variable called prompt
-`prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”`
+9. Create a new variable called prompt<br />
+
+`prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”`<br />
 
 `res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)`
 
-10. Save the cached copy to another drive dedicated to storing the models.
+10. Type in res to see the value
+
+11. Save the cached copy to another drive dedicated to storing the models.<br />
+
 `generator.save_pretrained(“D:\AI\pipelines\gpt-neox-20b”)`
 
-11. In future when loading the model I use <br />
+12. The next time I want to access the model I can do the following <br />
+Open a command prompt
+Type in python to to enter python.
+Enter the following line by line
+`from transformers import pipeline`
 `generator = pipeline(‘text-generation’, model = “D:\AI\pipelines\gpt-j-6b-Float16”)`
+`prompt = “How did Bucky Barnes and Natasha Romanoff meet in the comics?”`<br />
+`res = generator(prompt, max_length=100, do_sample=True, temperature=0.1)`
+
+
+
+
