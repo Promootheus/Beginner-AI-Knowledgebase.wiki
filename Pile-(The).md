@@ -11,3 +11,11 @@ Where can I download it?
 ***
 
 [https://pile.eleuther.ai/](https://pile.eleuther.ai/)
+
+***
+
+Download keeps failing in the browser, is there another way to download?
+
+***
+
+Yes, I've used UGet download manager from [https://ugetdm.com/](https://ugetdm.com/)
