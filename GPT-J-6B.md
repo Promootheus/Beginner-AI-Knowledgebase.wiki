@@ -1,6 +1,6 @@
 **Where to get GPT-J-6B?**
 
-[GPT-J-6B](https://huggingface.co/EleutherAI/gpt-j-6B/tree/main)
+[[GPT-J-6B](https://huggingface.co/EleutherAI/gpt-j-6B/tree/main)](https://huggingface.co/EleutherAI/gpt-j-6B/tree/main)
 
 **What are the files in the repository?**
 
