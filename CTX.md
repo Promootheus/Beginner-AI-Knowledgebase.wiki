@@ -1,0 +1,5 @@
+In GPT-J, the "ctx" hyperparameter stands for "context length". It refers to the number of tokens in the input text that the model will use to generate its output. The context length determines how much information the model has access to when generating text, as it sets the size of the window of tokens that the model considers at each step.
+
+For GPT-J-6B the length is set to 2048, then the model will consider the preceding 2048 tokens in the input when generating each token in the output. If the context length is shorter, the model will have less information to work with and may generate less coherent or relevant output.
+
+The optimal context length depends on the specific task and dataset, and may need to be tuned for different applications. Longer context lengths may lead to more coherent and fluent output, but may also increase computation time and require more memory. Conversely, shorter context lengths may be faster and more memory-efficient, but may result in less coherent output.
