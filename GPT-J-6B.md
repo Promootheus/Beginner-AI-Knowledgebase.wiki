@@ -8,14 +8,14 @@
 
 Hyperparameter | Value
 -- | --
-�����������nparameters​ | 6053381344
-�������nlayers​ | 28*
-������dmodel​ | 4096
-���dff​ | 16384
-�ℎ����nheads​ | 16
-�ℎ���dhead​ | 256
-����nctx​ | 2048
-������nvocab​ | 50257/50400† (same tokenizer as GPT-2/3)
+parameters​ | 6053381344
+layers​ | 28*
+model​ | 4096
+ff​ | 16384
+heads​ | 16
+head​ | 256
+ctx​ | 2048
+vocab​ | 50257/50400† (same tokenizer as GPT-2/3)
 Positional Encoding | Rotary Position Embedding (RoPE)
 RoPE Dimensions | 64
 
@@ -23,7 +23,11 @@ RoPE Dimensions | 64
 </body>
 </html>
 
+*Each layer consists of one feedforward block and one self attention block.
 
+† Although the embedding matrix has a size of 50400, only 50257 entries are used by the GPT-2 tokenizer.
+
+The model consists of 28 layers with a model dimension of 4096, and a feedforward dimension of 16384. The model dimension is split into 16 heads, each with a dimension of 256. Rotary Position Embedding (RoPE) is applied to 64 dimensions of each head. The model is trained with a tokenization vocabulary of 50257, using the same set of BPEs as GPT-2/GPT-3.
 
 
 28 layers in the GPT-J model:
