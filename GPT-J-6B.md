@@ -23,7 +23,7 @@ RoPE Dimensions | 64
 </body>
 </html>
 
-*Each layer consists of one feedforward block and one self attention block.
+*Each layer consists of one [feedforward block](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Feedforward-Layer) and one self attention block.
 
 † Although the embedding matrix has a size of 50400, only 50257 entries are used by the GPT-2 tokenizer.
 
