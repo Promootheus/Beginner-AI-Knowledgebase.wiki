@@ -14,7 +14,7 @@ model​ | 4096
 ff​ | 16384
 heads​ | 16
 head​ | 256
-ctx​ | 2048
+[ctx](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/_new) | 2048
 vocab​ | 50257/50400† (same tokenizer as GPT-2/3)
 Positional Encoding | Rotary Position Embedding (RoPE)
 RoPE Dimensions | 64
