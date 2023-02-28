@@ -8,7 +8,7 @@
 
 Hyperparameter | Value
 -- | --
-parameters​ | 6053381344
+[parameters](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Parameters)​ | 6053381344
 layers​ | 28*
 model​ | 4096
 ff​ | 16384
