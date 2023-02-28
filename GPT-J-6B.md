@@ -11,7 +11,7 @@ Hyperparameter | Value
 [parameters](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Parameters)​ | 6053381344
 layers​ | 28*
 model​ | 4096
-ff​ | 16384
+[ff](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/Feedforward-Layer) | 16384
 heads​ | 16
 head​ | 256
 [ctx](https://github.com/Promootheus/Beginner-AI-Knowledgebase/wiki/_new) | 2048
